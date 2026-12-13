@@ -12,14 +12,14 @@
     "gallery": {
       "id": "8d0786e4-7850-48a2-ba80-1050298f9444",
       "repoType": "viewer-document",
-      "revision": "077603681e20ec5fcce242d45fef4296ddd5c333",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf-db/077603681e20ec5fcce242d45fef4296ddd5c333/manifest.json"
+      "revision": "a9c51216a77a5de43ec54dd11ff73bfa83af5f7b",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf-db/a9c51216a77a5de43ec54dd11ff73bfa83af5f7b/manifest.json"
     },
     "paper": {
       "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
       "repoType": "viewer-document",
-      "revision": "ae81a2e995330fd1cfef4dcd0b77dc1b842a4096",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf/ae81a2e995330fd1cfef4dcd0b77dc1b842a4096/manifest.json"
+      "revision": "f4c14b70e8de1251bbb40e461972981bac55f6f7",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf/f4c14b70e8de1251bbb40e461972981bac55f6f7/manifest.json"
     }
   },
   "model": {
@@ -42,14 +42,14 @@
     "organizations": {
       "id": "9fe36769-5ad1-5f23-b6fe-77978ef87068",
       "repoType": "db-shard",
-      "revision": "8f142339ed763541b6ce1451d8f3eddf8ff84138",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-organizations/8f142339ed763541b6ce1451d8f3eddf8ff84138/manifest.json"
+      "revision": "c7911db5451d6afcbc14ae1b170e064b4dcc112d",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-organizations/c7911db5451d6afcbc14ae1b170e064b4dcc112d/manifest.json"
     },
     "publications": {
       "id": "f0762169-419d-5659-b9cc-bd050c71eaeb",
       "repoType": "db-shard",
-      "revision": "7616958cc9f845e55c495feb2cb7675811e36af4",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-publications/7616958cc9f845e55c495feb2cb7675811e36af4/manifest.json"
+      "revision": "39d13712f95ce83e25a23135ec6efc4d240ac94f",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-publications/39d13712f95ce83e25a23135ec6efc4d240ac94f/manifest.json"
     }
   }
 }
