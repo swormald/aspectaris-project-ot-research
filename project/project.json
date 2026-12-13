@@ -18,8 +18,8 @@
     "paper": {
       "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
       "repoType": "viewer-document",
-      "revision": "f4c14b70e8de1251bbb40e461972981bac55f6f7",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf/f4c14b70e8de1251bbb40e461972981bac55f6f7/manifest.json"
+      "revision": "c6b4230f665ae149e01d4933542e5cf61e1a8049",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf/c6b4230f665ae149e01d4933542e5cf61e1a8049/manifest.json"
     }
   },
   "model": {
@@ -48,8 +48,8 @@
     "publications": {
       "id": "f0762169-419d-5659-b9cc-bd050c71eaeb",
       "repoType": "db-shard",
-      "revision": "39d13712f95ce83e25a23135ec6efc4d240ac94f",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-publications/39d13712f95ce83e25a23135ec6efc4d240ac94f/manifest.json"
+      "revision": "c52b6991dd837915a7a01c0e10851ed659bf75fa",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-publications/c52b6991dd837915a7a01c0e10851ed659bf75fa/manifest.json"
     }
   }
 }
