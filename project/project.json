@@ -48,8 +48,8 @@
     "publications": {
       "id": "f0762169-419d-5659-b9cc-bd050c71eaeb",
       "repoType": "db-shard",
-      "revision": "c52b6991dd837915a7a01c0e10851ed659bf75fa",
-      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-publications/c52b6991dd837915a7a01c0e10851ed659bf75fa/manifest.json"
+      "revision": "2ba4eb709c121cee9c203adc9e6262da40c89e4d",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-publications/2ba4eb709c121cee9c203adc9e6262da40c89e4d/manifest.json"
     }
   }
 }
