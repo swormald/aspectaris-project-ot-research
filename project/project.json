@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "kind": "document-collection",
+  "population": "Autism and sensory differences",
+  "viewers": {
+    "world": {
+      "id": "294beb42-c52f-5e26-97d9-7ae4700a1ccb",
+      "repoType": "viewer-3d",
+      "revision": "16727e0920918752e2783a6d7e64a0aa5f231828",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-3d-globe/16727e0920918752e2783a6d7e64a0aa5f231828/manifest.json"
+    },
+    "gallery": {
+      "id": "8d0786e4-7850-48a2-ba80-1050298f9444",
+      "repoType": "viewer-document",
+      "revision": "e5dc0d72d2e2858d262b0f43d2128cfb054eb6a2",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf-db/e5dc0d72d2e2858d262b0f43d2128cfb054eb6a2/manifest.json"
+    },
+    "paper": {
+      "id": "bb4745cb-302f-5127-82ed-64536db6eb02",
+      "repoType": "viewer-document",
+      "revision": "7b6a2e763e9828bc6996266c983357a420d8cb47",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-viewer-pdf/7b6a2e763e9828bc6996266c983357a420d8cb47/manifest.json"
+    }
+  },
+  "model": {
+    "id": "d7cdcf7e-cd8a-5acc-a3a0-f623e392b54a",
+    "repoType": "object-3d",
+    "revision": "34edc0b80eae1e26251745836d353edc61c72f21",
+    "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-3d-earth/34edc0b80eae1e26251745836d353edc61c72f21/manifest.json",
+    "name": "Earth"
+  },
+  "initialCamera": {
+    "lat": 27,
+    "lng": -77,
+    "altitude": 1.75
+  },
+  "formats": {
+    "organizations": "aspectaris.ot-organizations.v1",
+    "publications": "aspectaris.ot-papers.v1"
+  },
+  "shards": {
+    "organizations": {
+      "id": "9fe36769-5ad1-5f23-b6fe-77978ef87068",
+      "repoType": "db-shard",
+      "revision": "8f142339ed763541b6ce1451d8f3eddf8ff84138",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-organizations/8f142339ed763541b6ce1451d8f3eddf8ff84138/manifest.json"
+    },
+    "publications": {
+      "id": "f0762169-419d-5659-b9cc-bd050c71eaeb",
+      "repoType": "db-shard",
+      "revision": "7616958cc9f845e55c495feb2cb7675811e36af4",
+      "manifest": "https://raw.githubusercontent.com/swormald/aspectaris-db-ot-publications/7616958cc9f845e55c495feb2cb7675811e36af4/manifest.json"
+    }
+  }
+}
